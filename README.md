@@ -1,5 +1,7 @@
 # memdrift sample: does your agent remember what changed?
 
+**Landing page:** https://alexenabled.github.io/memdrift-sample/
+
 20 free tasks from **memdrift**, certified long-horizon memory environments for LLM agents.
 Requirements are set, revised, scheduled for later, cancelled and contradicted by decoys across
 hundreds of earlier chat sessions; the agent must act on what is in force **today**.
