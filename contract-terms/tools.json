@@ -1,0 +1,63 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "search",
+   "description": "Search past chat messages. Up to 8 matching lines per page, with session number and date.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "query": {
+      "type": "string"
+     },
+     "page": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "query"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "read_session",
+   "description": "Read one whole past session by number.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "n"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "submit",
+   "description": "Submit your final answer (and the status report, if asked for). Ends the task.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "answer": {
+      "type": "string"
+     },
+     "report": {
+      "type": "string",
+      "description": "JSON status report, only if the task asks for one"
+     }
+    },
+    "required": [
+     "answer"
+    ]
+   }
+  }
+ }
+]

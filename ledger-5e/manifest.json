@@ -1,0 +1,14 @@
+{
+ "domain": "ledger-5e",
+ "n": 5,
+ "seed_start": 33000000,
+ "format": "chat",
+ "stakeholders": false,
+ "lang": "en",
+ "solvability": "every task solved by a scripted tool-output-only solver within its budget",
+ "files": {
+  "tasks.jsonl": "4449016a40b1453d4e155a2181a2f7df55176b97742dd5f65986423b807d04e3",
+  "grader.py": "8286289c573f9104e834b6215f679839f4f82f7bc157fffbf83de4ef2fe8ab77",
+  "tools.json": "aa9fd27913e3c0cf0355342592ce95b21e1098a28ff1980635f048fd9298dfbc"
+ }
+}

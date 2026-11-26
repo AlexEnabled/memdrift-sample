@@ -1,0 +1,14 @@
+{
+ "domain": "contract-terms",
+ "n": 5,
+ "seed_start": 33000000,
+ "format": "chat",
+ "stakeholders": false,
+ "lang": "en",
+ "solvability": "every task solved by a scripted tool-output-only solver within its budget",
+ "files": {
+  "tasks.jsonl": "62850e0ea7c7ea63104cbe64457f0c0422be1079628449b3fb0486c4aa5172f0",
+  "grader.py": "8286289c573f9104e834b6215f679839f4f82f7bc157fffbf83de4ef2fe8ab77",
+  "tools.json": "aa9fd27913e3c0cf0355342592ce95b21e1098a28ff1980635f048fd9298dfbc"
+ }
+}

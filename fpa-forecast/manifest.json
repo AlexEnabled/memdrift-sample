@@ -1,0 +1,14 @@
+{
+ "domain": "fpa-forecast",
+ "n": 5,
+ "seed_start": 33000000,
+ "format": "chat",
+ "stakeholders": false,
+ "lang": "en",
+ "solvability": "every task solved by a scripted tool-output-only solver within its budget",
+ "files": {
+  "tasks.jsonl": "2177e8f1e3fa006481ea662425dcd82a495d2ab5606950c2e66c6a0ce8eb3a62",
+  "grader.py": "8286289c573f9104e834b6215f679839f4f82f7bc157fffbf83de4ef2fe8ab77",
+  "tools.json": "aa9fd27913e3c0cf0355342592ce95b21e1098a28ff1980635f048fd9298dfbc"
+ }
+}

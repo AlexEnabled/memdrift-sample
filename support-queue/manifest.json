@@ -1,0 +1,14 @@
+{
+ "domain": "support-queue",
+ "n": 5,
+ "seed_start": 33000000,
+ "format": "chat",
+ "stakeholders": false,
+ "lang": "en",
+ "solvability": "every task solved by a scripted tool-output-only solver within its budget",
+ "files": {
+  "tasks.jsonl": "26bc3d117ad63672ee0d19888a944227e8c23cb51ea67b6e28e4e03302c168ac",
+  "grader.py": "8286289c573f9104e834b6215f679839f4f82f7bc157fffbf83de4ef2fe8ab77",
+  "tools.json": "aa9fd27913e3c0cf0355342592ce95b21e1098a28ff1980635f048fd9298dfbc"
+ }
+}
