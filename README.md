@@ -20,7 +20,14 @@ hundreds of earlier chat sessions; the agent must act on what is in force **toda
     python run_eval.py support-queue --model anthropic/claude-haiku-5.5
     python support-queue/grader.py support-queue/tasks.jsonl support-queue/answers-anthropic_claude-haiku-5.5.jsonl
 
-Reference: Claude Sonnet 5.5 fully solves 0/8 support queues; Haiku 5.5 gets 0/18 ledger characters fully right.
+## Leaderboard (this sample, run with `run_eval.py`)
+
+| model | support-queue | contract-terms | fpa-forecast | ledger-5e | fully solved |
+|---|---|---|---|---|---|
+| Claude Haiku 5.5 | 4/5 (85%) | 3/5 (75%) | 1/5 (20%) | 2/5 (53%) | **10/20** |
+
+Small samples swing a lot: on larger runs Haiku 5.5 fully solved 1/6 support queues and 0/6
+ledgers, and Sonnet 5.5 solved 0/8 support queues. Send your model's numbers and we'll add them.
 
 ## More
 
