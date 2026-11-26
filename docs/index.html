@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>memdrift: certified long-horizon memory environments for LLM agents</title>
+<meta name="description" content="Certified multi-session RL environments and eval packs: agents must act on requirements that changed across hundreds of sessions. Proven solvable, shortcut-proof, exact graders.">
+<style>
+:root{--bg:#f7f8fa;--fg:#151b23;--mute:#5a6472;--line:#dde2e8;--acc:#2350c4}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1318;--fg:#e4e9ef;--mute:#98a3b1;--line:#2a333e;--acc:#86a8ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:48px 20px 72px}h1{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:0 0 12px}
+h2{font-size:21px;margin:40px 0 10px}p{max-width:68ch}.mute{color:var(--mute)}a{color:var(--acc)}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left}th{color:var(--mute);font-weight:600}
+.cta{display:inline-block;margin-top:14px;padding:10px 16px;border:1px solid var(--acc);border-radius:6px;text-decoration:none}
+code{font-family:ui-monospace,monospace;font-size:14px}
+</style></head><body><main>
+<p class="mute">RL environments and eval packs</p>
+<h1>Does your agent remember what changed?</h1>
+<p>memdrift builds long-horizon tasks where requirements are <b>set, revised, scheduled for later, cancelled, overruled by seniority</b>, or only ever hypothetical, across hundreds of earlier chat sessions or issue-tracker threads. The agent has to act on what is in force <b>today</b>.</p>
+<p>Every task is <b>proven solvable</b>: a scripted agent that sees only tool output reaches full reward within the budget. Every task is also <b>certified</b>: five shortcut strategies each score at most 50% through the task's own grader. Grading is exact, with no LLM judge.</p>
+<a class="cta" href="https://github.com/AlexEnabled/memdrift-sample">Try the free 20-task sample</a>
+
+<h2>Results</h2>
+<table><tr><th>model</th><th>task</th><th>fully solved</th></tr>
+<tr><td>Claude Sonnet 5.5</td><td>support queues</td><td>0 / 8</td></tr>
+<tr><td>Claude Haiku 5.5</td><td>5e campaign ledger (graded by a rules engine)</td><td>0 / 18 characters</td></tr>
+<tr><td>Claude Haiku 5.5</td><td>hard preset vs standard (support and contracts)</td><td>38% vs 70%</td></tr>
+<tr><td>Claude Haiku 5.5</td><td>free sample (standard)</td><td>10 / 20</td></tr></table>
+
+<h2>What we offer</h2>
+<table><tr><th>offer</th><th>from</th></tr>
+<tr><td>Private, never-published pack: 500 tasks in one domain, calibration on 2 models, your format</td><td>$5,000</td></tr>
+<tr><td>Exclusive pack, 12 months</td><td>$20,000</td></tr>
+<tr><td>Compile <i>your</i> verifiable tasks into certified multi-session versions</td><td>$8,000</td></tr>
+<tr><td>Reward-integrity audit of one environment's graders</td><td>$1,500</td></tr>
+<tr><td>Verified tool-use traces for fine-tuning, per 1,000</td><td>$2,000</td></tr></table>
+<p class="mute">Domains: coding with hidden tests, support queues, legal contract terms, FP&amp;A forecasts, expense policy, care plans, travel, deploy config, D&amp;D 5e bookkeeping, and WebDesk, a computer-use support-desk clone. Formats: chat or issue tracker. Languages: English, Dutch and German.</p>
+
+<h2>Contact</h2>
+<p><b>enabledapplications@gmail.com</b>. Interactive demo on the Prime Intellect Environments Hub: <code>enabled/memdrift</code>.</p>
+</main></body></html>
