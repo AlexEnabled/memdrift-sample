@@ -33,8 +33,8 @@ ledgers, and Sonnet 5.5 solved 0/8 support queues. Send your model's numbers and
 
 ## More
 
-- **Eval Pack 1:** 280 tasks across 10 sets, including coding with hidden tests and an issue-tracker
-  format with seniority rules.
+- **Eval Pack 1 (340 tasks, 12 sets, incl. hard preset, coding with hidden tests, issue-tracker format):**
+  [buy, personal $79](https://appenable.gumroad.com/l/memdrift-pack-1) · [buy, team licence $499](https://appenable.gumroad.com/l/memdrift-pack-1-team)
 - **For labs and environment vendors:** private never-published packs, exclusive licences,
   compiling your own verifiable tasks into multi-session versions, a computer-use web app clone
   and reward-integrity audits: **enabledapplications@gmail.com**
