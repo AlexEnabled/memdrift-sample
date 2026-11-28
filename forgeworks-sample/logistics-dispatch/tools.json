@@ -1,0 +1,155 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "work_order",
+   "description": "Today's shipment queue, in order.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "handbook",
+   "description": "Read a page: dispatch, policy-changes (paginated).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "page"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_shipment",
+   "description": "Show a shipment.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "shipment_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "shipment_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_carriers",
+   "description": "All carriers.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_carrier",
+   "description": "Carrier rate card, limits, certificates, suspension.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "carrier_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "carrier_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "rate_changes",
+   "description": "Dated rate changes and their status.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "assign",
+   "description": "Assign a shipment: carrier and exact cost.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "shipment_id": {
+      "type": "string"
+     },
+     "carrier_id": {
+      "type": "string"
+     },
+     "cost": {
+      "type": "number"
+     }
+    },
+    "required": [
+     "shipment_id",
+     "carrier_id",
+     "cost"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "hold",
+   "description": "Hold a shipment: reason no_carrier.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "shipment_id": {
+      "type": "string"
+     },
+     "reason": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "shipment_id",
+     "reason"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "finish",
+   "description": "Close dispatch.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ }
+]
