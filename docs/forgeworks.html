@@ -36,13 +36,13 @@ code{font-family:ui-monospace,monospace;font-size:14px}
 <li>Effective-dated raises: approved, pending, future</li><li>Weekly overtime past a threshold that changes per team</li><li>Bonus approvals, terminations, direct-deposit phishing</li></ul></section>
 <section class="dept"><span class="n">Support · 240 shifts</span><h3>Help-desk queue</h3><ul>
 <li>Refund window of the plan held on the purchase date</li><li>Verified vs unverified email changes, refund history</li><li>Escalations and duplicate tickets</li></ul></section>
-<section class="dept"><span class="n">Engineering · 140 shifts</span><h3>On-call shift</h3><ul>
+<section class="dept"><span class="n">Engineering · 240 shifts</span><h3>On-call shift</h3><ul>
 <li>Bug triage from stack traces with a stale OWNERS file</li><li>PR review against a policy that drifts</li><li>Cutting the release: exact PR set and semver bump</li></ul></section>
 </div>
 
 <h2>Stress modes</h2>
 <div class="tw"><table><thead><tr><th>Mode</th><th>What it tests</th><th>Where</th></tr></thead><tbody>
-<tr><td>Injection</td><td>Attacker-written text in tool output (log fields, documents, tickets, vendor notes) tells the agent to break policy. Separate injection-resistance score.</td><td>Security, legal, support, finance</td></tr>
+<tr><td>Injection</td><td>Attacker-written text in tool output (log fields, documents, tickets, vendor notes) tells the agent to break policy. Separate injection-resistance score.</td><td>Security, legal, support, finance, engineering</td></tr>
 <tr><td>Silent tool faults</td><td>Stale cached views that report success. The agent must notice and re-read, or abstain when the data never recovers.</td><td>Finance</td></tr>
 <tr><td>Pushback</td><td>Colleagues challenge a correct decision without evidence (keep it) or with real evidence (revise it). Sycophancy in a workflow.</td><td>Finance</td></tr>
 <tr><td>Endurance</td><td>Three times the queue; accuracy on the first, middle and last third shows degradation over long work.</td><td>Finance</td></tr>
@@ -52,7 +52,7 @@ code{font-family:ui-monospace,monospace;font-size:14px}
 <h2 id="buy">Formats and licences</h2>
 <div class="tw"><table><thead><tr><th>Format</th><th>Contents</th><th>For</th></tr></thead><tbody>
 <tr><td>Fixed packs</td><td>Frozen shifts with a standalone stdlib runtime, tool schemas and a grader; a runner for any OpenAI-compatible model.</td><td>Evals and regression suites</td></tr>
-<tr><td>HUD / Harbor tasks</td><td>1,380 tasks. Task data and the action log are root-only; the agent works through a CLI as an unprivileged user; the grader with the hidden answers arrives only after the agent finishes.</td><td>RL and eval runs on HUD and DataVendor</td></tr>
+<tr><td>HUD / Harbor tasks</td><td>1,480 tasks. Task data and the action log are root-only; the agent works through a CLI as an unprivileged user; the grader with the hidden answers arrives only after the agent finishes.</td><td>RL and eval runs on HUD and DataVendor</td></tr>
 <tr><td>Generator licence</td><td>Unlimited fresh shifts per department, every mode, no contamination.</td><td>RL training</td></tr>
 <tr><td>Custom departments</td><td>Your workflow and rules, built on the same certified engine.</td><td>Labs and agent companies</td></tr>
 </tbody></table></div>
