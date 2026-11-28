@@ -1,0 +1,157 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "work_order",
+   "description": "Today's leave requests, in order.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "handbook",
+   "description": "Read a page: leave, announcements (paginated).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "page"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_request",
+   "description": "Show a leave request.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "request_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "request_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_employee",
+   "description": "Employee record: team, FTE, balances, carryover, doctor's notes.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "employee_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "employee_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "holidays",
+   "description": "Public holidays this year.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "approve",
+   "description": "Approve with the number of working days.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "request_id": {
+      "type": "string"
+     },
+     "days": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "request_id",
+     "days"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "reject",
+   "description": "Reject: reason blackout or insufficient_balance.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "request_id": {
+      "type": "string"
+     },
+     "reason": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "request_id",
+     "reason"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "request_documents",
+   "description": "Ask for a doctor's note.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "request_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "request_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "finish",
+   "description": "Close the queue.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ }
+]

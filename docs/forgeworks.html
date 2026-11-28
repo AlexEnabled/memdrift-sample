@@ -24,7 +24,7 @@ code{font-family:ui-monospace,monospace;font-size:14px}
 <p>Every shift is <b>proven solvable</b>: a scripted agent that reads only tool output scores 100%. Every shift is <b>certified</b>: each shortcut strategy gets every trap item built for it wrong, and an agent taking all shortcuts at once scores at most 50%. Grading looks only at the actions taken, never at the agent's text, and acting twice on an item scores 0.</p>
 <div><a class="cta" href="https://github.com/AlexEnabled/memdrift-sample/tree/main/forgeworks-sample">Free sample: 17 shifts</a><a class="cta" href="https://app.primeintellect.ai/dashboard/environments/enabled/forgeworks-demo">Run the demos on the Prime Environments Hub</a><a class="cta" href="#buy">Packs, licences and HUD tasks</a></div>
 
-<h2>Twelve departments</h2>
+<h2>Thirteen departments</h2>
 <div class="grid">
 <section class="dept"><span class="n">Finance · 380 shifts</span><h3>Accounts payable</h3><ul>
 <li>3-way match with a drifting price tolerance</li><li>Duplicates and approval thresholds</li><li>Bank-detail changes: only callback-verified ones count; email-confirmed and lookalike-domain requests are fraud</li></ul></section>
@@ -36,6 +36,8 @@ code{font-family:ui-monospace,monospace;font-size:14px}
 <li>Effective-dated raises: approved, pending, future</li><li>Weekly overtime past a threshold that changes per team</li><li>Bonus approvals, terminations, direct-deposit phishing</li></ul></section>
 <section class="dept"><span class="n">Support · 240 shifts</span><h3>Help-desk queue</h3><ul>
 <li>Refund window of the plan held on the purchase date</li><li>Verified vs unverified email changes, refund history</li><li>Escalations and duplicate tickets</li></ul></section>
+<section class="dept"><span class="n">HR · 140 queues</span><h3>Leave administration</h3><ul>
+<li>Working days that skip weekends and public holidays; team blackouts</li><li>Balances with part-time accrual, expiring carryover, days used earlier in the queue</li><li>A sick-note threshold that changes</li></ul></section>
 <section class="dept"><span class="n">Tax · 140 queues</span><h3>EU VAT invoicing</h3><ul>
 <li>Reverse charge only with a VAT number valid on the invoice date</li><li>Origin vs destination around a threshold that accumulates across the queue</li><li>Reduced-rate bands and bulletin rate changes, graded to the cent</li></ul></section>
 <section class="dept"><span class="n">Procurement · 140 queues</span><h3>Purchase requisitions</h3><ul>
@@ -64,7 +66,8 @@ code{font-family:ui-monospace,monospace;font-size:14px}
 <a href="https://app.primeintellect.ai/dashboard/environments/enabled/forgeworks-logistics-demo">logistics</a> ·
 <a href="https://app.primeintellect.ai/dashboard/environments/enabled/forgeworks-it-demo">IT access</a> ·
 <a href="https://app.primeintellect.ai/dashboard/environments/enabled/forgeworks-procurement-demo">procurement</a> ·
-<a href="https://app.primeintellect.ai/dashboard/environments/enabled/forgeworks-tax-demo">tax</a></p>
+<a href="https://app.primeintellect.ai/dashboard/environments/enabled/forgeworks-tax-demo">tax</a> ·
+<a href="https://app.primeintellect.ai/dashboard/environments/enabled/forgeworks-hr-demo">HR</a></p>
 
 <h2>Stress modes</h2>
 <div class="tw"><table><thead><tr><th>Mode</th><th>What it tests</th><th>Where</th></tr></thead><tbody>
@@ -79,7 +82,7 @@ code{font-family:ui-monospace,monospace;font-size:14px}
 <div class="tw"><table><thead><tr><th>Format</th><th>Contents</th><th>For</th></tr></thead><tbody>
 <tr><td>Verified trajectories</td><td>2,100 full-shift tool-use runs across the six departments, each scoring 1.0, in OpenAI fine-tuning format.</td><td>SFT warm-start</td></tr>
 <tr><td>Fixed packs</td><td>Frozen shifts with a standalone stdlib runtime, tool schemas and a grader; a runner for any OpenAI-compatible model.</td><td>Evals and regression suites</td></tr>
-<tr><td>HUD / Harbor tasks</td><td>2,320 tasks. Task data and the action log are root-only; the agent works through a CLI as an unprivileged user; the grader with the hidden answers arrives only after the agent finishes.</td><td>RL and eval runs on HUD and DataVendor</td></tr>
+<tr><td>HUD / Harbor tasks</td><td>2,460 tasks. Task data and the action log are root-only; the agent works through a CLI as an unprivileged user; the grader with the hidden answers arrives only after the agent finishes.</td><td>RL and eval runs on HUD and DataVendor</td></tr>
 <tr><td>Generator licence</td><td>A pip-installable Python package with a Gym-style API: <code>forgeworks.make("finance-ap", "stress", seed)</code>, then <code>reset()</code> and <code>step(tool, args)</code>, with the end-state reward and sub-scores when the shift ends. Unlimited fresh certified shifts, every mode, no contamination.</td><td>RL training</td></tr>
 <tr><td>Custom departments</td><td>Your workflow and rules, built on the same certified engine.</td><td>Labs and agent companies</td></tr>
 </tbody></table></div>

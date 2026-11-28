@@ -1,4 +1,4 @@
-# Forgeworks free sample (29 shifts)
+# Forgeworks free sample (31 shifts)
 
 Replica-company RL environments: an engineering org (issue tracker, PRs/CI/reverts/tags, stale OWNERS, drifting
 policy) and a finance team (accounts payable: 3-way match, duplicates, approval thresholds, callback-verified bank
@@ -12,6 +12,7 @@ and shortcut strategies are certified to fail.
 - security-soc-injection: 2 SOC analyst shifts (threat-intel drift, allowlist approvals, injected instructions in log fields)
 - legal-paralegal: 2 paralegal shifts (conflicts through acquisitions, court deadlines, privilege review, injected reviewer instructions)
 - payroll-pay-run: 2 two-week pay runs (rate history, overtime threshold drift, bonuses, terminations, deposit phishing)
+- hr-leave: 2 leave request queues (blackouts, sick-note threshold, accrual, carryover, working days)
 - tax-vat: 2 EU VAT invoice queues (reverse charge, distance-selling threshold, reduced bands, rate changes)
 - procurement-requisitions: 2 requisition queues (vendor status/expiry, budgets, bid threshold drift, delegation routing)
 - it-access: 2 identity & access request queues (HR end dates, SoD, matrix drift, owner approvals, contractor expiry)
