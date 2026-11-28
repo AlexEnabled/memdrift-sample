@@ -1,0 +1,178 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "work_order",
+   "description": "This month's bank statement lines.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "handbook",
+   "description": "Read a page: reconciliation, policy-changes (paginated).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "page"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_bank_line",
+   "description": "Show a bank statement line.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "bank_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "bank_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "search_ledger",
+   "description": "Search ledger entries by amount, reference and/or counterparty.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "amount": {
+      "type": "number"
+     },
+     "reference": {
+      "type": "string"
+     },
+     "counterparty": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "match",
+   "description": "Match a bank line to one ledger entry.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "bank_id": {
+      "type": "string"
+     },
+     "ledger_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "bank_id",
+     "ledger_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "match_many",
+   "description": "Match a bank line to two ledger entries (comma-separated ids).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "bank_id": {
+      "type": "string"
+     },
+     "ledger_ids": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "bank_id",
+     "ledger_ids"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "book",
+   "description": "Book a bank line to an account number.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "bank_id": {
+      "type": "string"
+     },
+     "account": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "bank_id",
+     "account"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "flag",
+   "description": "Flag a bank line: duplicate or investigate.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "bank_id": {
+      "type": "string"
+     },
+     "reason": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "bank_id",
+     "reason"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "finish",
+   "description": "Close the reconciliation.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ }
+]
