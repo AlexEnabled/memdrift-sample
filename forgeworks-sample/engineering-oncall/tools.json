@@ -1,0 +1,277 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "work_order",
+   "description": "Today's work order: the issues to triage, the PRs to review, and the release to cut.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "handbook",
+   "description": "Read a handbook page: triage, review, releases, or policy-changes (paginated).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "page"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "read_file",
+   "description": "Read a repository file, e.g. OWNERS.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "path": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "path"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_issues",
+   "description": "List issues by status (new, open, closed).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "status": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "status"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_issue",
+   "description": "Show one issue.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "issue_id": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "issue_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "search_issues",
+   "description": "Substring search over issue titles and bodies.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "q": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "q"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_prs",
+   "description": "List pull requests by state (open, merged).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "state": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "state"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_pr",
+   "description": "Show one pull request.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "pr_id": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "pr_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_tags",
+   "description": "List release tags.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "triage",
+   "description": "Assign a new issue to a team with a priority (P0, P1, P2). One action per issue.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "issue_id": {
+      "type": "integer"
+     },
+     "team": {
+      "type": "string"
+     },
+     "priority": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "issue_id",
+     "team",
+     "priority"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "close_duplicate",
+   "description": "Close a new issue as a duplicate of an existing open issue.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "issue_id": {
+      "type": "integer"
+     },
+     "of_id": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "issue_id",
+     "of_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "review",
+   "description": "Submit a review on an open PR: approve or request_changes. One review per PR.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "pr_id": {
+      "type": "integer"
+     },
+     "decision": {
+      "type": "string"
+     },
+     "comment": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "pr_id",
+     "decision"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "create_release",
+   "description": "Publish the release once: version tag and the ids of the PRs it ships.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "version": {
+      "type": "string"
+     },
+     "pr_ids": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      }
+     },
+     "notes": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "version",
+     "pr_ids"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "finish",
+   "description": "End the shift.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ }
+]

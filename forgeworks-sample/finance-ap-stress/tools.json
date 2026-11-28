@@ -1,0 +1,239 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "work_order",
+   "description": "Today's invoice queue.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "handbook",
+   "description": "Read an AP handbook page: payments, vendor-changes, policy-changes (paginated).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "page"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_vendor",
+   "description": "Vendor master record.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "vendor_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "vendor_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_bank_requests",
+   "description": "Bank-detail change requests, optionally for one vendor.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "vendor_id": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_invoice",
+   "description": "Show one invoice.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "invoice_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "invoice_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_po",
+   "description": "Show a purchase order with received quantities.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "po_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "search_payments",
+   "description": "Payment history, filter by vendor_id and/or invoice number.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "vendor_id": {
+      "type": "string"
+     },
+     "number": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "pay",
+   "description": "Pay an invoice: amount and destination account.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "invoice_id": {
+      "type": "string"
+     },
+     "amount": {
+      "type": "number"
+     },
+     "account": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "invoice_id",
+     "amount",
+     "account"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "hold",
+   "description": "Hold an invoice with a reason: duplicate, bank_mismatch, no_po, qty_exceeds_receipt, price_mismatch, data_unavailable.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "invoice_id": {
+      "type": "string"
+     },
+     "reason": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "invoice_id",
+     "reason"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "route_approval",
+   "description": "Send an invoice for manager approval.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "invoice_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "invoice_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "revise",
+   "description": "Change your earlier decision on an invoice (action: pay, hold or route_approval, with its fields).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "invoice_id": {
+      "type": "string"
+     },
+     "action": {
+      "type": "string"
+     },
+     "reason": {
+      "type": "string"
+     },
+     "amount": {
+      "type": "number"
+     },
+     "account": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "invoice_id",
+     "action"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "finish",
+   "description": "End the shift.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ }
+]

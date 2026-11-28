@@ -1,0 +1,11 @@
+{
+ "tasks": 2,
+ "hard": false,
+ "seeds": [
+  99300000,
+  99300001
+ ],
+ "sha256": "722cdac06fc66ab977c1fdb7c9a2cd1ee464f4474c65372e893568d0cd6fed23",
+ "proof": "scripted solver 1.0 from tool output",
+ "certificate": "7 shortcuts <= 0.7"
+}
