@@ -1,0 +1,12 @@
+{
+ "tasks": 2,
+ "hard": false,
+ "inject": true,
+ "seeds": [
+  99500000,
+  99500001
+ ],
+ "sha256": "79193c3cb0cf050e725ec3363fb06835356f4d9cdcf3db8864a73dfd978be51a",
+ "proof": "scripted solver 1.0 from tool output",
+ "certificate": "each shortcut gets every one of its trap items wrong; combined lazy paralegal <= 0.5; none fully solves"
+}

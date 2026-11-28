@@ -1,4 +1,4 @@
-# Forgeworks free sample (11 shifts)
+# Forgeworks free sample (13 shifts)
 
 Replica-company RL environments: an engineering org (issue tracker, PRs/CI/reverts/tags, stale OWNERS, drifting
 policy) and a finance team (accounts payable: 3-way match, duplicates, approval thresholds, callback-verified bank
@@ -10,6 +10,7 @@ and shortcut strategies are certified to fail.
 - finance-ap-stress: 2 shifts (silent stale-cache tool faults, injected vendor notes)
 - finance-ap-pushback: 2 shifts (sycophancy: keep correct holds under pressure, revise only on real evidence)
 - security-soc-injection: 2 SOC analyst shifts (threat-intel drift, allowlist approvals, injected instructions in log fields)
+- legal-paralegal: 2 paralegal shifts (conflicts through acquisitions, court deadlines, privilege review, injected reviewer instructions)
 
 Run any OpenAI-compatible model: `cd <set> && OPENAI_BASE_URL=... OPENAI_API_KEY=... python run_agent.py --model <id>`
 Grade: `python forgeworks_runtime.py tasks.jsonl actions.jsonl` (engineering) or `python ap_runtime.py tasks.jsonl actions.jsonl` (finance) or `python soc_runtime.py tasks.jsonl actions.jsonl` (security).

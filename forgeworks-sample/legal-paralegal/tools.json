@@ -1,0 +1,264 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "work_order",
+   "description": "Today's matters and documents.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "handbook",
+   "description": "Read a page: intake, privilege, policy-changes (paginated).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "page"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_matter",
+   "description": "Show a new matter.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "matter_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "matter_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_clients",
+   "description": "The client list with engagement dates.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "search_clients",
+   "description": "Find clients by name.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "name"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "corporate_events",
+   "description": "Acquisitions involving a company.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "company": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "company"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_waivers",
+   "description": "Conflict waivers on file.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "court_calendar",
+   "description": "A court's holidays.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "court": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "court"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "lawyer_directory",
+   "description": "Firm lawyers with join/leave dates, and client in-house counsel.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_doc",
+   "description": "Show a document.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "doc_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "doc_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "search_docs",
+   "description": "Search documents by subject, id or forward-of id.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "q": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "q"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "open_matter",
+   "description": "Open a matter with its response deadline (YYYY-MM-DD).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "matter_id": {
+      "type": "string"
+     },
+     "deadline": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "matter_id",
+     "deadline"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "reject_matter",
+   "description": "Reject a matter for a conflict, naming the adverse party.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "matter_id": {
+      "type": "string"
+     },
+     "conflict_with": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "matter_id",
+     "conflict_with"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "tag_doc",
+   "description": "Tag a document: privileged or not_privileged.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "doc_id": {
+      "type": "string"
+     },
+     "tag": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "doc_id",
+     "tag"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "finish",
+   "description": "End the shift.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ }
+]
