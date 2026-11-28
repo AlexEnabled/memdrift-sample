@@ -1,0 +1,193 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "work_order",
+   "description": "Today's claims queue, in processing order.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "handbook",
+   "description": "Read a page: claims, policy-changes (paginated).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "page"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "fee_schedule",
+   "description": "Base fee schedule and which procedures need prior authorization.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_claim",
+   "description": "Show a claim.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "claim_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "claim_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_member",
+   "description": "Member coverage and deductible.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "member_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "member_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_provider",
+   "description": "Provider directory listing and network participation dates.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "provider_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "provider_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "prior_auths",
+   "description": "Prior authorizations for a member.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "member_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "member_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "claim_history",
+   "description": "Paid claims for a member.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "member_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "member_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "pay",
+   "description": "Pay a claim: the plan's amount to the cent.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "claim_id": {
+      "type": "string"
+     },
+     "amount": {
+      "type": "number"
+     }
+    },
+    "required": [
+     "claim_id",
+     "amount"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "deny",
+   "description": "Deny a claim: reason duplicate, not_eligible or no_prior_auth.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "claim_id": {
+      "type": "string"
+     },
+     "reason": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "claim_id",
+     "reason"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "finish",
+   "description": "Close the queue.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ }
+]
