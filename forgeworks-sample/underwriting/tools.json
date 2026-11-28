@@ -1,0 +1,145 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "work_order",
+   "description": "Today's submissions.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "handbook",
+   "description": "Read a page: guide, bulletin (paginated).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "page"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_submission",
+   "description": "Show a submission.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "sub_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "sub_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "loss_runs",
+   "description": "Claims history for a submission.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "sub_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "sub_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "inspection",
+   "description": "Inspection report: verified safety devices.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "sub_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "sub_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "quote",
+   "description": "Quote the exact premium.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "sub_id": {
+      "type": "string"
+     },
+     "premium": {
+      "type": "number"
+     }
+    },
+    "required": [
+     "sub_id",
+     "premium"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "decline",
+   "description": "Decline: reason prohibited_class or claims_history.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "sub_id": {
+      "type": "string"
+     },
+     "reason": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "sub_id",
+     "reason"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "finish",
+   "description": "Close the queue.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ }
+]

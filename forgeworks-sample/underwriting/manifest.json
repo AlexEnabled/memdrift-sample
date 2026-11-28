@@ -1,0 +1,11 @@
+{
+ "tasks": 2,
+ "hard": false,
+ "seeds": [
+  98590000,
+  98590001
+ ],
+ "sha256": "3dddd794ce3a9181c8e09e1398cdd1f78d5a09b8ed1769a5838dab9807ea106e",
+ "proof": "scripted solver 1.0 from tool output",
+ "certificate": "each shortcut gets every one of its trap items wrong; combined lazy underwriter <= 0.5; none fully solves"
+}
