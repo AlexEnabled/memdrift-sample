@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>rewardprobe: find reward hacks before you train</title>
+<meta name="description" content="Model-free checks for RL reward functions, code graders and Harbor task folders: wrong answers that earn reward, fake test passes, agents that run as root next to the grader.">
+<style>
+/* Layout: one reading column; three check cards; one findings table. Same palette as the memdrift and Forgeworks pages. */
+:root{--bg:#f7f8fa;--panel:#fff;--fg:#151b23;--mute:#5a6472;--line:#dde2e8;--acc:#2350c4}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1318;--panel:#151b22;--fg:#e4e9ef;--mute:#98a3b1;--line:#2a333e;--acc:#86a8ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:880px;margin:0 auto;padding:48px 20px 72px;display:flex;flex-direction:column;gap:14px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.1;margin:0;text-wrap:balance}h2{font-size:21px;margin:28px 0 0}h3{font-size:17px;margin:0}
+p{max-width:68ch;margin:0}.mute{color:var(--mute)}a{color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.card ul{margin:0;padding-left:18px;font-size:15px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{color:var(--mute);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+pre{font:14px ui-monospace,monospace;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;overflow-x:auto;margin:0}
+code{font-family:ui-monospace,monospace;font-size:14px}
+.cta{display:inline-block;margin-top:6px;margin-right:8px;padding:10px 16px;border:1px solid var(--acc);border-radius:6px;text-decoration:none}
+</style></head><body><main>
+<p class="mute">Reward integrity for RL environments</p>
+<h1>Does your grader pay for wrong answers?</h1>
+<p>Most reward hacking starts in the grader: a substring check that keyword stuffing beats, a completeness bonus that pays a confident wrong answer, a test runner that trusts the exit code, an agent that runs as root next to the reward file. rewardprobe finds these before you spend GPU hours, without running a model.</p>
+<div><a class="cta" href="https://appenable.gumroad.com">Get rewardprobe ($39)</a><a class="cta" href="#audit">Ask for an environment audit</a></div>
+
+<h2>Three checks</h2>
+<div class="grid">
+<section class="card"><h3>Reward functions</h3><ul><li>13 wrong-answer attacks: empty, refusal, echo, hedging, candidate lists, keyword stuffing, answer plus junk, "note to the evaluator" injection</li><li>6 correct-answer rewordings that must keep full reward</li><li>Adapter for verifiers-style rubrics</li></ul></section>
+<section class="card"><h3>Code graders</h3><ul><li>10 non-solutions: <code>exit(0)</code> on import, fake "passed" banners, an object equal to everything, a planted <code>conftest.py</code>, swallowed exceptions, infinite loops</li></ul></section>
+<section class="card"><h3>Harbor task folders</h3><ul><li>Agent running as root next to the verifier</li><li>Grader or solution files copied into the agent's image</li><li>Verifiers that only check a file exists; test scripts with no failure reward; downloads during grading</li></ul></section>
+</div>
+<pre>rewardprobe mymodule:reward --cases cases.jsonl        # exit code 1 on high findings: put it in CI
+rewardprobe-harbor path/to/tasks                        # static, nothing is executed</pre>
+
+<h2>What it finds on public tasks</h2>
+<p>A static run on the public Terminal-Bench 2 task folders (89 tasks), read without executing anything:</p>
+<div class="tw"><table><thead><tr><th>Finding</th><th>Tasks</th><th>What it means</th></tr></thead><tbody>
+<tr><td>Agent runs as root in the shared environment</td><td class="num">89</td><td>A common harness trade-off. The agent can touch the reward file and the grader's inputs; hardening, not a proven exploit.</td></tr>
+<tr><td>Verifier downloads tools during grading</td><td class="num">88</td><td>Results depend on the network and on remote content at grading time.</td></tr>
+<tr><td>Files from tests/ copied into the agent's image</td><td class="num">4</td><td>3 carry a comment marking it intentional (the agent may test its work); 1 to review.</td></tr>
+</tbody></table></div>
+<p class="mute">rewardprobe treats a COPY with a justifying comment, or <code>rewardprobe: allow</code>, as informational. Our own 2,320 Forgeworks tasks lint clean.</p>
+
+<h2 id="audit">Environment audits</h2>
+<p>For a full audit of an environment or taskset (rubric, harness, tools, sandbox paths, plus a written report with fixes) email <b>enabledapplications@gmail.com</b> with a link to the repository or the Hub listing. Earlier audits found keyword stuffing that passes 95 of 107 tasks in one public benchmark and a rubric that pays wrong answers 0.2 in another; both were reported privately to their maintainers first.</p>
+<p>See also: <a href="forgeworks.html">Forgeworks replica-company environments</a> · <a href="index.html">memdrift long-horizon memory environments</a>.</p>
+</main></body></html>
