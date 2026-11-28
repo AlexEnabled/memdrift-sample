@@ -1,0 +1,173 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "work_order",
+   "description": "Today's pay run.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "handbook",
+   "description": "Read a page: payroll, policy-changes (paginated).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "page"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_employee",
+   "description": "Employee record.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "employee_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "employee_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_timesheet",
+   "description": "Daily hours for the period.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "employee_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "employee_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "rate_history",
+   "description": "Hourly rate changes for an employee.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "employee_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "employee_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_bonuses",
+   "description": "Bonus requests this period.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "direct_deposit_requests",
+   "description": "Direct-deposit change requests.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "pay",
+   "description": "Pay an employee: gross (to the cent) and account.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "employee_id": {
+      "type": "string"
+     },
+     "gross": {
+      "type": "number"
+     },
+     "account": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "employee_id",
+     "gross",
+     "account"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "hold",
+   "description": "Hold an employee's pay: reason terminated or missing_timesheet.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "employee_id": {
+      "type": "string"
+     },
+     "reason": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "employee_id",
+     "reason"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "finish",
+   "description": "Close the pay run.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ }
+]
