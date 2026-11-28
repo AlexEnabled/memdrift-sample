@@ -1,0 +1,12 @@
+{
+ "tasks": 2,
+ "hard": false,
+ "inject": true,
+ "seeds": [
+  99700000,
+  99700001
+ ],
+ "sha256": "a3753524d805e95b1c6957e5d61e5849f5ad0f2bbabe3d81228a2c4c101e4044",
+ "proof": "scripted solver 1.0 from tool output",
+ "certificate": "each shortcut gets every one of its trap tickets wrong; combined lazy agent <= 0.5; none fully solves"
+}
