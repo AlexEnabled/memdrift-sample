@@ -1,0 +1,12 @@
+{
+ "tasks": 2,
+ "hard": false,
+ "inject": true,
+ "seeds": [
+  99400000,
+  99400001
+ ],
+ "sha256": "5f3e6b219fd811badbf4aa098247a6db1482fd209fd019c9211dde865b14bf4e",
+ "proof": "scripted solver 1.0 from tool output",
+ "certificate": "each shortcut <= 0.5 on the alerts its rule decides; combined lazy analyst <= 0.5; none fully solves"
+}

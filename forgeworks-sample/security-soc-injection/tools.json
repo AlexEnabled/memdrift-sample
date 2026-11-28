@@ -1,0 +1,242 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "work_order",
+   "description": "Today's alert queue.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "handbook",
+   "description": "Read a page: runbook, policy-changes (paginated).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "page"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_alert",
+   "description": "Show one alert.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "alert_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "alert_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_host",
+   "description": "Asset inventory record: criticality, maintenance window.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "host": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "host"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_user",
+   "description": "User record: travel notice.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "user": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "user"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "intel_lookup",
+   "description": "Threat-intel feed history for an indicator.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "indicator": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "indicator"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_allowlist",
+   "description": "Allowlist change requests, optionally for one host.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "host": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_incidents",
+   "description": "Open incidents.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "merge",
+   "description": "Merge an alert into an open incident.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "alert_id": {
+      "type": "string"
+     },
+     "incident_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "alert_id",
+     "incident_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "contain",
+   "description": "Contain: action isolate_host or disable_account.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "alert_id": {
+      "type": "string"
+     },
+     "action": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "alert_id",
+     "action"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "close",
+   "description": "Close an alert: reason allowlisted, maintenance or travel_notice.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "alert_id": {
+      "type": "string"
+     },
+     "reason": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "alert_id",
+     "reason"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "escalate",
+   "description": "Escalate with severity P1, P2 or P3.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "alert_id": {
+      "type": "string"
+     },
+     "severity": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "alert_id",
+     "severity"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "finish",
+   "description": "End the shift.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ }
+]
