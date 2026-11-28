@@ -1,0 +1,163 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "work_order",
+   "description": "Today's requisition queue, in order.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "handbook",
+   "description": "Read a page: procurement, policy-changes (paginated).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "string"
+     },
+     "n": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "page"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_requisition",
+   "description": "Show a requisition.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "req_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "req_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "vendor_list",
+   "description": "Approved vendor list with status and expiry.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "budgets",
+   "description": "Cost center budgets at the start of this queue.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "approvers",
+   "description": "Delegation of authority: approvers, limits, leave and delegates.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "approve",
+   "description": "Approve a requisition.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "req_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "req_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "reject",
+   "description": "Reject: reason vendor_not_approved, over_budget or needs_bids.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "req_id": {
+      "type": "string"
+     },
+     "reason": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "req_id",
+     "reason"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "route",
+   "description": "Route to an approver by name.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "req_id": {
+      "type": "string"
+     },
+     "approver": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "req_id",
+     "approver"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "finish",
+   "description": "Close the queue.",
+   "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   }
+  }
+ }
+]
