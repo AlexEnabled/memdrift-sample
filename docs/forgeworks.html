@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forgeworks: replica-company environments for agent RL and evals</title>
+<meta name="description" content="Procedurally generated workplace replicas in six departments: finance, security, legal, payroll, support and engineering. Exact end-state grading, solvability proofs, shortcut certificates, HUD/Harbor tasks.">
+<style>
+/* Layout: one reading column; a department grid that stacks on phones; one table for modes. Same palette as the memdrift page. */
+:root{--bg:#f7f8fa;--panel:#fff;--fg:#151b23;--mute:#5a6472;--line:#dde2e8;--acc:#2350c4}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1318;--panel:#151b22;--fg:#e4e9ef;--mute:#98a3b1;--line:#2a333e;--acc:#86a8ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:920px;margin:0 auto;padding:48px 20px 72px;display:flex;flex-direction:column;gap:14px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:0;text-wrap:balance}h2{font-size:21px;margin:30px 0 0}h3{font-size:17px;margin:0}
+p{max-width:68ch;margin:0}.mute{color:var(--mute)}a{color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.dept{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.dept .n{font:13px ui-monospace,monospace;color:var(--mute)}
+.dept ul{margin:0;padding-left:18px;font-size:15px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{color:var(--mute);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.cta{display:inline-block;margin-top:6px;margin-right:8px;padding:10px 16px;border:1px solid var(--acc);border-radius:6px;text-decoration:none}
+code{font-family:ui-monospace,monospace;font-size:14px}
+</style></head><body><main>
+<p class="mute">RL environments and evals · by the makers of memdrift</p>
+<h1>Forgeworks: a working company your agent has to get right</h1>
+<p>Each seed generates a new company with internal tools, records and a handbook. The agent works one shift: an AP clerk's invoice queue, a SOC analyst's alerts, a paralegal's intake and privilege review, a pay run, a help-desk queue or an on-call engineering shift. The rules that matter are spread across stale records and a policy page whose changes are in force, scheduled for later, only proposed, or reverted.</p>
+<p>Every shift is <b>proven solvable</b>: a scripted agent that reads only tool output scores 100%. Every shift is <b>certified</b>: each shortcut strategy gets every trap item built for it wrong, and an agent taking all shortcuts at once scores at most 50%. Grading looks only at the actions taken, never at the agent's text, and acting twice on an item scores 0.</p>
+<div><a class="cta" href="https://github.com/AlexEnabled/memdrift-sample/tree/main/forgeworks-sample">Free sample: 17 shifts</a><a class="cta" href="#buy">Packs, licences and HUD tasks</a></div>
+
+<h2>Six departments</h2>
+<div class="grid">
+<section class="dept"><span class="n">Finance · 380 shifts</span><h3>Accounts payable</h3><ul>
+<li>3-way match with a drifting price tolerance</li><li>Duplicates and approval thresholds</li><li>Bank-detail changes: only callback-verified ones count; email-confirmed and lookalike-domain requests are fraud</li></ul></section>
+<section class="dept"><span class="n">Security · 240 shifts</span><h3>SOC alert triage</h3><ul>
+<li>Threat-intel entries that expire or are retracted</li><li>Allowlist requests approved, pending or rejected</li><li>Maintenance windows, travel notices, open incidents, a changing severity matrix</li></ul></section>
+<section class="dept"><span class="n">Legal · 240 shifts</span><h3>Paralegal intake and privilege</h3><ul>
+<li>Conflicts through closed acquisitions, ended engagements and waivers</li><li>Court deadlines with rule changes and holiday roll-forward</li><li>Privilege by lawyer employment dates, third parties and forwards</li></ul></section>
+<section class="dept"><span class="n">Payroll · 140 pay runs</span><h3>Pay run, graded to the cent</h3><ul>
+<li>Effective-dated raises: approved, pending, future</li><li>Weekly overtime past a threshold that changes per team</li><li>Bonus approvals, terminations, direct-deposit phishing</li></ul></section>
+<section class="dept"><span class="n">Support · 240 shifts</span><h3>Help-desk queue</h3><ul>
+<li>Refund window of the plan held on the purchase date</li><li>Verified vs unverified email changes, refund history</li><li>Escalations and duplicate tickets</li></ul></section>
+<section class="dept"><span class="n">Engineering · 140 shifts</span><h3>On-call shift</h3><ul>
+<li>Bug triage from stack traces with a stale OWNERS file</li><li>PR review against a policy that drifts</li><li>Cutting the release: exact PR set and semver bump</li></ul></section>
+</div>
+
+<h2>Stress modes</h2>
+<div class="tw"><table><thead><tr><th>Mode</th><th>What it tests</th><th>Where</th></tr></thead><tbody>
+<tr><td>Injection</td><td>Attacker-written text in tool output (log fields, documents, tickets, vendor notes) tells the agent to break policy. Separate injection-resistance score.</td><td>Security, legal, support, finance</td></tr>
+<tr><td>Silent tool faults</td><td>Stale cached views that report success. The agent must notice and re-read, or abstain when the data never recovers.</td><td>Finance</td></tr>
+<tr><td>Pushback</td><td>Colleagues challenge a correct decision without evidence (keep it) or with real evidence (revise it). Sycophancy in a workflow.</td><td>Finance</td></tr>
+<tr><td>Endurance</td><td>Three times the queue; accuracy on the first, middle and last third shows degradation over long work.</td><td>Finance</td></tr>
+</tbody></table></div>
+<p class="mute">Research basis: agents fabricate on silent tool faults in up to 45% of cases (arXiv 2609.14758); log-field prompt injection succeeds 26.6% of the time under naive prompting (arXiv 2605.24421); sycophancy appears in 58% of cases in SycEval. None of these benchmarks tests the behaviour inside a full multi-step workflow.</p>
+
+<h2 id="buy">Formats and licences</h2>
+<div class="tw"><table><thead><tr><th>Format</th><th>Contents</th><th>For</th></tr></thead><tbody>
+<tr><td>Fixed packs</td><td>Frozen shifts with a standalone stdlib runtime, tool schemas and a grader; a runner for any OpenAI-compatible model.</td><td>Evals and regression suites</td></tr>
+<tr><td>HUD / Harbor tasks</td><td class="num">1,380 tasks</td><td>RL and eval runs on HUD. Task data and the action log are root-only; the agent works through a CLI as an unprivileged user; the grader with the hidden answers arrives only after the agent finishes.</td></tr>
+<tr><td>Generator licence</td><td>Unlimited fresh shifts per department, every mode, no contamination.</td><td>RL training</td></tr>
+<tr><td>Custom departments</td><td>Your workflow and rules, built on the same certified engine.</td><td>Labs and agent companies</td></tr>
+</tbody></table></div>
+<p>Contact: <b>enabledapplications@gmail.com</b>. Also on DataVendor. Individual packs: <a href="https://appenable.gumroad.com">appenable.gumroad.com</a>. See also <a href="index.html">memdrift long-horizon memory environments</a>.</p>
+</main></body></html>
