@@ -2,6 +2,13 @@
 
 **Landing page:** https://alexenabled.github.io/memdrift-sample/
 
+> **Also from here:** [long-horizon-agent-evals](https://github.com/AlexEnabled/long-horizon-agent-evals)
+> — four environments where the agent runs a whole simulated work period. Claude Opus 5.5 passes 4 of
+> 51 biobank week runs; Sonnet 5.5 passes 0 of 2 dispatch weeks through a briefing layer and 2 of 2
+> without it. Free runnable samples, and `bash verify.sh` reproduces the fairness controls in under a
+> minute. Results: <https://alexenabled.github.io/long-horizon-agent-evals/>
+
+
 20 free tasks from **memdrift**, certified long-horizon memory environments for LLM agents.
 Requirements are set, revised, scheduled for later, cancelled and contradicted by decoys across
 hundreds of earlier chat sessions; the agent must act on what is in force **today**.
