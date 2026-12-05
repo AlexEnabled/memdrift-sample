@@ -40,11 +40,13 @@ ledgers, and Sonnet 5.5 solved 0/8 support queues. Send your model's numbers and
 
 ## More
 
-- **Eval Pack 1 (340 tasks, 12 sets, incl. hard preset, coding with hidden tests, issue-tracker format):**
-  [buy, personal $79](https://appenable.gumroad.com/l/memdrift-pack-1) · [buy, team licence $499](https://appenable.gumroad.com/l/memdrift-pack-1-team)
+- **The measured results, and the packs we licence:**
+  <https://alexenabled.github.io/long-horizon-agent-evals/>
 - **For labs and environment vendors:** private never-published packs, exclusive licences,
   compiling your own verifiable tasks into multi-session versions, a computer-use web app clone
   and reward-integrity audits: **enabledapplications@gmail.com**
-- Free interactive demo on the Prime Intellect Environments Hub: `enabled/memdrift`
+- Free interactive demo on the Prime Intellect Environments Hub:
+  [`enabled/memdrift-memory-demo`](https://app.primeintellect.ai/dashboard/environments/enabled/memdrift-memory-demo)
+  — these same 20 tasks as a `verifiers` environment: `prime env install enabled/memdrift-memory-demo`
 
 Sample tasks are CC-BY-4.0. The ledger-5e tasks include material from the SRD 5.1 by Wizards of the Coast LLC, CC-BY-4.0.
